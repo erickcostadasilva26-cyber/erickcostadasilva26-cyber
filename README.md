@@ -1,16 +1,21 @@
-## Hi there 👋
+Erick_cs
 
-<!--
-**erickcostadasilva26-cyber/erickcostadasilva26-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technical support analyst for ERP systems. I help users with day-to-day issues, investigate problems in the database with SQL, and document what I find so the next case is faster to solve.
 
-Here are some ideas to get you started:
+Outside of work, I build my own tools for Windows in Python.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Projects
+PC Turbo: free, open-source optimizer for Windows 10 and 11, built in Python with Tkinter. Health check, safe one-click tweaks with undo, cleanup, drivers, apps through winget, network repair and a game mode. It installs with a normal installer and updates itself, checking each download's SHA-256. MIT.
+Learning
+
+Web development through The Odin Project: HTML, CSS and JavaScript exercises, a recipes page and a rock-paper-scissors game.
+
+What I work with
+Support: ERP systems, user support, troubleshooting, documentation
+Databases: SQL
+Development: Python, Tkinter, PyInstaller, Inno Setup
+Web: HTML, CSS, JavaScript
+Tools: Git, GitHub Actions, Windows
+Contact
+
+LinkedIn · Caxias do Sul, RS, Brazil
